@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Information Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Student Information Form</h1>
+
+    <form onsubmit="return validateForm()">
+      
+      <label>Full Name:</label>
+      <input type="text" id="name" placeholder="Enter your name">
+      <span class="error" id="nameError"></span>
+
+      <label>Address:</label>
+      <textarea id="address" placeholder="Enter your address"></textarea>
+      <span class="error" id="addressError"></span>
+
+      <label>City:</label>
+      <input type="text" id="city" placeholder="Enter your city">
+      <span class="error" id="cityError"></span>
+
+      <label>State:</label>
+      <input type="text" id="state" placeholder="Enter your state">
+      <span class="error" id="stateError"></span>
+
+      <label>Gender:</label><br>
+      <input type="radio" name="gender" value="Male"> Male
+      <input type="radio" name="gender" value="Female"> Female
+      <input type="radio" name="gender" value="Other"> Other
+      <br><span class="error" id="genderError"></span>
+
+      <label>Mobile Number:</label>
+      <input type="text" id="mobile" placeholder="Enter 10-digit number">
+      <span class="error" id="mobileError"></span>
+
+      <label>Email:</label>
+      <input type="text" id="email" placeholder="Enter your email">
+      <span class="error" id="emailError"></span>
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

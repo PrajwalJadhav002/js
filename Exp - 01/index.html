@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Shape Area Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="page-header">
+    <h1>Shape Area Calculator</h1>
+    <p class="subtitle">Enter dimensions below and click <b>Calculate</b> to see the area.</p>
+  </header>
+
+  <main class="container">
+    <!-- Triangle -->
+    <section class="shape-card" id="triangleCard">
+      <h3>Triangle (Heron's Formula)</h3>
+      <div class="inputs">
+        <label>Side A <input id="a" type="number" step="any" min="0" value="5"></label>
+        <label>Side B <input id="b" type="number" step="any" min="0" value="10"></label>
+        <label>Side C <input id="c" type="number" step="any" min="0" value="11"></label>
+      </div>
+      <button id="calcTriangle">Calculate Area</button>
+      <div class="result" id="triangleResult"></div>
+      <div class="error" id="triangleError"></div>
+    </section>
+
+    <!-- Rectangle -->
+    <section class="shape-card" id="rectangleCard">
+      <h3>Rectangle</h3>
+      <div class="inputs">
+        <label>Length <input id="length" type="number" step="any" min="0" value="70"></label>
+        <label>Width <input id="width" type="number" step="any" min="0" value="11"></label>
+      </div>
+      <button id="calcRectangle">Calculate Area</button>
+      <div class="result" id="rectangleResult"></div>
+      <div class="error" id="rectangleError"></div>
+    </section>
+
+    <!-- Circle -->
+    <section class="shape-card" id="circleCard">
+      <h3>Circle</h3>
+      <div class="inputs">
+        <label>Radius <input id="radius" type="number" step="any" min="0" value="8"></label>
+      </div>
+      <button id="calcCircle">Calculate Area</button>
+      <div class="result" id="circleResult"></div>
+      <div class="error" id="circleError"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Multiplication Table Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>Multiplication Table Generator</h1>
+    <p class="subtitle">Enter a number and its limit to generate the table below.</p>
+  </header>
+
+  <main class="main-wrapper">
+    <section class="calc-card">
+      <div class="input-group">
+        <label for="multiplicand">Multiplicand</label>
+        <input id="multiplicand" type="number" min="0" placeholder="e.g. 5" />
+      </div>
+
+      <div class="input-group">
+        <label for="multiplier">Multiplier</label>
+        <input id="multiplier" type="number" min="0" placeholder="e.g. 10" />
+      </div>
+
+      <div class="button-group">
+        <button id="generate">Generate Table</button>
+        <button id="clear" class="secondary">Clear</button>
+      </div>
+
+      <div id="warning" class="warning" aria-live="polite"></div>
+
+      <section class="output">
+        <h3>Generated Table</h3>
+        <ul id="result" class="result-list"></ul>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

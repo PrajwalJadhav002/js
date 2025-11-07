@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>String Comparison Experiment - Aryan Kanire 42229</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <main class="container">
+        <div class="card">
+            <header class="project-header">
+                <h1>String Comparison Experiment</h1>
+                <p class="description">Compare strings using different equality operators and methods</p>
+            </header>
+
+            <section class="main-content">
+                <div class="form-row">
+                <label for="str1">String 1:</label>
+                <input id="str1" type="text" placeholder="Enter first string" />
+            </div>
+            <div class="form-row">
+                <label for="str2">String 2:</label>
+                <input id="str2" type="text" placeholder="Enter second string" />
+            </div>
+
+                <div class="actions">
+                    <button id="btn-compare">Compare</button>
+                    <button id="btn-clear" class="secondary">Clear</button>
+                </div>
+
+                <div id="warning" class="warning" aria-live="polite"></div>
+
+                <div id="results" class="results" aria-live="polite" hidden>
+                    <p><strong>String 1:</strong> <span id="out-str1"></span></p>
+                    <p><strong>String 2:</strong> <span id="out-str2"></span></p>
+                    <p><strong>Length Comparison:</strong> <span id="out-length"></span></p>
+                    <p><strong>Loose Equality (==):</strong> <span id="out-loose"></span></p>
+                    <p><strong>Strict Equality (===):</strong> <span id="out-strict"></span></p>
+                    <p><strong>Lowercase Equality (custom function):</strong> <span id="out-lowercase"></span></p>
+                    <p><strong>Alphabetical Order (localeCompare):</strong> <span id="out-locale"></span></p>
+                </div>
+
+                <p class="note">Note: localeCompare respects locale. Loose equality uses type coercion (==). Strict equality
+                    compares value and type (===). Lowercase comparison converts both strings to lowercase before comparing.</p>
+            </section>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>

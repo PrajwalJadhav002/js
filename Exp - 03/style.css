@@ -1,0 +1,113 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f9fa;
+  margin: 0;
+  padding: 20px;
+  color: #222;
+}
+
+.topbar {
+  text-align: center;
+  background: #007bff;
+  color: white;
+  padding: 12px;
+  border-radius: 6px;
+}
+
+.topbar p {
+  margin: 4px 0;
+  font-size: 14px;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.utility-card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+  width: 90%;
+  max-width: 700px;
+}
+
+.utility-card h1 {
+  text-align: center;
+  color: #007bff;
+}
+
+.utility-section {
+  margin-top: 18px;
+  border-top: 1px solid #eee;
+  padding-top: 10px;
+}
+
+.utility-section h2 {
+  color: #007bff;
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.input-group {
+  margin-bottom: 10px;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.replace-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+button {
+  flex: 1;
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 8px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+button.outline {
+  background: #f8f8f8;
+  color: #007bff;
+  border: 1px solid #ccc;
+}
+
+.output {
+  margin-top: 8px;
+  padding: 6px;
+  border: 1px dashed #ccc;
+  min-height: 30px;
+  border-radius: 4px;
+  font-family: monospace;
+  background: #fafafa;
+}
+
+.note, .footer-note {
+  font-size: 13px;
+  color: #666;
+  text-align: center;
+  margin-top: 6px;
+}

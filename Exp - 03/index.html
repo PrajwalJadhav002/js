@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>String Utilities — Reverse / Palindrome / Replace</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  
+  <main class="container">
+    <div class="utility-card">
+      <h1>String Utilities</h1>
+
+      <!-- Reverse -->
+      <section class="utility-section">
+        <h2>Reverse String</h2>
+        <div class="input-group">
+          <input id="reverse-input" type="text" placeholder="Enter text to reverse" />
+          <div class="buttons">
+            <button id="btn-reverse">Reverse</button>
+            <button id="clear-reverse" class="outline">Clear</button>
+          </div>
+          <div id="reverse-output" class="output"></div>
+        </div>
+      </section>
+
+      <!-- Palindrome -->
+      <section class="utility-section">
+        <h2>Palindrome Check</h2>
+        <div class="input-group">
+          <input id="palindrome-input" type="text" placeholder="Type string to check" />
+          <div class="buttons">
+            <button id="btn-palindrome">Check</button>
+            <button id="clear-palindrome" class="outline">Clear</button>
+          </div>
+          <div id="palindrome-output" class="output"></div>
+        </div>
+      </section>
+
+      <!-- Replace First -->
+      <section class="utility-section">
+        <h2>Replace First Occurrence</h2>
+        <div class="input-group">
+          <input id="replace-first-string" type="text" placeholder="Original string" />
+          <div class="replace-row">
+            <input id="replace-first-old" type="text" placeholder="Old text" />
+            <input id="replace-first-new" type="text" placeholder="New text" />
+          </div>
+          <div class="buttons">
+            <button id="btn-replace-first">Replace First</button>
+            <button id="clear-replace-first" class="outline">Clear</button>
+          </div>
+          <div id="replace-first-output" class="output"></div>
+        </div>
+      </section>
+
+      <!-- Replace All -->
+      <section class="utility-section">
+        <h2>Replace All Occurrences</h2>
+        <div class="input-group">
+          <input id="replace-all-string" type="text" placeholder="Original string" />
+          <div class="replace-row">
+            <input id="replace-all-old" type="text" placeholder="Old text" />
+            <input id="replace-all-new" type="text" placeholder="New text" />
+          </div>
+          <div class="buttons">
+            <button id="btn-replace-all">Replace All</button>
+            <button id="clear-replace-all" class="outline">Clear</button>
+          </div>
+          <div id="replace-all-output" class="output"></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

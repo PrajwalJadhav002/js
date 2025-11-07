@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Background Color Events</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="container">
+    <h1>Background Color Events</h1>
+
+    <!-- Hover Event -->
+    <section class="card" id="hoverBox"
+      onmouseover="changeColorOnHover(this)"
+      onmouseout="resetColor(this)">
+      <h2>Mouse Over Event</h2>
+      <p>Hover over this box to change the page background color.</p>
+    </section>
+
+    <!-- Focus Event -->
+    <section class="card">
+      <h2>Focus Event</h2>
+      <label for="focusInput">Enter your name:</label>
+      <input type="text" id="focusInput"
+        onfocus="changeColorOnFocus(this)"
+        onblur="resetInputColor(this)"
+        placeholder="Click here" />
+    </section>
+
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

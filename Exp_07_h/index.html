@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Array & Array Objects in JavaScript</title>
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <div class="container">
+  <h1>Array & Array Object Operations</h1>
+
+  <div class="shape-box">
+   <h2>Create Array</h2>
+   <label>Enter array elements (comma separated):</label>
+   <input type="text" id="arrayInput" placeholder="e.g. 10,20,30">
+   <button onclick="createArray()">Create Array</button>
+  </div>
+
+  <div class="shape-box">
+   <h2>Append Object</h2>
+   <label>Enter object in key:value format:</label>
+   <input type="text" id="objectInput" placeholder="e.g. name: xyz">
+   <button onclick="appendObject()">Append Object</button>
+  </div>
+
+  <div class="shape-box">
+   <h2>Check if Array</h2>
+   <label>Enter a value to test:</label>
+   <input type="text" id="checkValue" placeholder="e.g. [1,2,3] or hello">
+   <button onclick="checkIfArray()">Check</button>
+  </div>
+
+  <div class="shape-box">
+   <h2>Array Methods</h2>
+   <button onclick="usePush()">Push()</button>
+   <button onclick="usePop()">Pop()</button>
+   <button onclick="useShift()">Shift()</button>
+   <button onclick="useUnshift()">Unshift()</button>
+  </div>
+
+  <div id="result"></div>
+
+  <div class="info">
+    <h3>Name: Harshad Chavan</h3>
+      <h3>Roll Number: 42208</h3>
+  </div>
+ </div>
+
+ <script src="script.js"></script>
+</body>
+</html>
